@@ -1,0 +1,15 @@
+/* css styles */
+/* 正文与普通文本：宋体及常见中文衬线回退 */
+body {
+  font-family: "SimSun", "NSimSun", "Songti SC", "Noto Serif SC", serif;
+}
+
+/* 保持页面大标题（title-block）使用主题默认的无衬线字体 */
+.quarto-title-block .title {
+  font-family: var(--bs-font-sans-serif);
+}
+
+/* 让 .text-center 包裹的内容更紧凑一些，可选 */
+.text-center {
+  line-height: 1.7;
+}

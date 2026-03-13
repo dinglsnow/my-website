@@ -1,0 +1,5 @@
+---
+title: "关于Ta"
+---
+
+![Ta](image/Ta.jpg){.img-fluid style="display:block; margin:1rem auto; max-width:1200px; width:100%;"}

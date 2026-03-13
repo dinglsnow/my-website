@@ -1,0 +1,7 @@
+---
+title: "关于你"
+---
+
+# 欢迎你来到我的网页
+
+![欢迎](image/you.jpg){.img-fluid style="display:block; margin:1rem auto; max-width:900px; width:100%;"}

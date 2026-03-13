@@ -1,0 +1,17 @@
+---
+title: "丁俐杉的个人主页"
+title-block-banner: "rgba(242, 233, 107, 0.34)"
+---
+
+![dls'look](image/look.jpg){width=160 height=160 style="object-fit:cover; border-radius:50%; float:right; margin:0 0 1rem 1rem;"}
+
+# 关于我
+
+学号：2025303110114
+
+<span class="badge bg-primary">学生</span>
+<span class="badge bg-success">PDD资深买手</span>
+<span class="badge bg-warning text-dark">88VIP用户</span>
+
+- 专长：Sleep / Eat / Drink / Play games
+- 技能栈：R / Python / Quarto / Git / GIS

@@ -1,0 +1,20 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "丁俐杉的个人主页"
+  navbar:
+    left:
+      - href: index.qmd
+        text: 关于我
+      - href: about-you.qmd
+        text: 关于你
+      - href: about-ta.qmd
+        text: 关于Ta
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
